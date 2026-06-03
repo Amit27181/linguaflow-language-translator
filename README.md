@@ -40,6 +40,30 @@ project-folder/
 │── script.js
 ```
 
+
+## Screenshots
+
+### Home Page
+
+![Home Page](assets/home-page.png)
+
+### Translation Demo
+
+![Translation Demo](assets/translation-demo.png)
+
+### Dark Mode
+
+![Dark Mode](assets/dark-mode.png)
+
+### PDF Download
+
+![PDF Download](assets/pdf.png)
+
+### Statistics Dashboard
+
+![Statistics](assets/stats.png)
+
+
 ## Future Improvements
 
 * AI chatbot integration
